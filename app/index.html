@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday deals, checked live</title>
+<meta name="description" content="Black Friday and Cyber Monday deals with live-checked prices, honest verdicts, and cross-store comparison.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">●</span>
+      <span class="brand-name">DealBeacon</span>
+      <span class="brand-tag">Black Friday deals, checked live — not by hype.</span>
+    </div>
+    <nav class="topnav" aria-label="Main">
+      <a href="#top">All deals</a>
+      <a href="#how">How we check</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Black Friday deals worth your money</h1>
+    <p class="hero-lede" id="hero-lede">Loading checked deals…</p>
+    <p class="hero-sub">Sorted by biggest saving first. Every price below was re-checked live on 28 Nov 2026. Every card says whether the deal is really a deal, and why.</p>
+    <div class="hero-stats" id="hero-stats" aria-label="Deal summary"></div>
+  </section>
+
+  <section class="filters" id="filters" aria-label="Search and filters">
+    <div class="filter-grid">
+      <label class="field field-search">
+        <span>Search</span>
+        <input id="q" type="search" placeholder="Try &quot;AirPods&quot;, &quot;TV&quot; or &quot;KitchenAid&quot;" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>Category</span>
+        <select id="f-cat"><option value="">All</option></select>
+      </label>
+      <label class="field">
+        <span>Store</span>
+        <select id="f-store"><option value="">All</option></select>
+      </label>
+      <label class="field">
+        <span>Discount</span>
+        <select id="f-disc">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="60">60% off or more</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Verdict</span>
+        <select id="f-verdict">
+          <option value="">Any verdict</option>
+          <option value="record">Record low</option>
+          <option value="strong">Strong price</option>
+          <option value="routine">Routine sale</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Sort by</span>
+        <select id="f-sort">
+          <option value="saving">Biggest saving</option>
+          <option value="discount">Biggest discount %</option>
+          <option value="price-low">Price: low to high</option>
+          <option value="price-high">Price: high to low</option>
+          <option value="score">Best deal score</option>
+        </select>
+      </label>
+    </div>
+    <div class="filter-row">
+      <p class="showing" id="showing" aria-live="polite">Showing deals…</p>
+      <button type="button" id="clear" class="clear-btn">Clear all filters</button>
+    </div>
+  </section>
+
+  <noscript><p class="empty">DealBeacon needs JavaScript to show its checked deals. Please enable JavaScript and reload.</p></noscript>
+
+  <section id="grid" class="grid" aria-label="Deals"></section>
+  <p id="empty" class="empty" hidden>No deals match those filters. Try clearing one — every deal here was checked live, so the list is short on purpose.</p>
+
+  <section id="detail" class="detail" hidden aria-label="Deal detail"></section>
+
+  <section id="how" class="how">
+    <h2>How we check</h2>
+    <div class="how-grid">
+      <div class="how-card">
+        <h3>Read at the store</h3>
+        <p>Each price was read on the check date shown on its card, at the store itself or in a deals source that names the store. The source is named on every deal page.</p>
+      </div>
+      <div class="how-card">
+        <h3>Honest verdicts</h3>
+        <p><strong>Record low</strong> means the lowest price we have seen for that product. <strong>Strong price</strong> means well below its usual price. <strong>Routine sale</strong> means a normal discount dressed up for Black Friday — we say so plainly.</p>
+      </div>
+      <div class="how-card">
+        <h3>Same product, every store</h3>
+        <p>When the same product is on sale at more than one store, the grid shows the best price once. Open the deal to compare every store side by side before you buy.</p>
+      </div>
+    </div>
+    <p class="how-note">Prices and stock move fast during Black Friday. Always confirm the price at the store before you pay — the link on each deal goes straight to the product.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>DealBeacon</strong> — Black Friday &amp; Cyber Monday 2026. Real deals, checked live. Fake discounts, labelled.</p>
+    <p class="footer-small" id="footer-checked"></p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
